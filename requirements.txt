@@ -1,0 +1,7 @@
+Flask>=2.2
+slack_sdk>=3.20
+slack_bolt>=1.18
+apscheduler>=3.9
+nltk>=3.8
+python-dateutil>=2.8
+python-dotenv>=1.0
